@@ -223,7 +223,7 @@ const RegistrationForm: React.FC = () => {
               value={formData.country}
               onChange={handleChange}
               className={`w-full px-4 py-3 rounded-lg border ${errors.country ? 'border-red-500' : 'border-gray-300'}`}
-              placeholder="مثال: السعودية"
+              placeholder="مثال: العراق"
             />
             {errors.country && <p className="text-red-500 text-sm mt-1">{errors.country}</p>}
           </div>
@@ -239,7 +239,7 @@ const RegistrationForm: React.FC = () => {
               value={formData.phone}
               onChange={handleChange}
               className={`w-full px-4 py-3 rounded-lg border ${errors.phone ? 'border-red-500' : 'border-gray-300'} text-right`}
-              placeholder="+966 50 000 0000"
+              placeholder="+964 50 000 0000"
             />
             {errors.phone && <p className="text-red-500 text-sm mt-1">{errors.phone}</p>}
           </div>
